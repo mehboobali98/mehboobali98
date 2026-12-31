@@ -55,7 +55,7 @@ Closed source, so here is what they were and what they had to solve.
 > room past that. It's a node canvas now: actions chain, each branches on success or failure, and
 > every run writes a step-by-step log, so a rule that misfires can be read instead of guessed at.
 > Led technical delivery with a team of about eight engineers, and built the HTTP request node,
-> webhook triggers and branching myself. It's the program I still run.
+> webhook triggers and branching myself. It's the program I still run, and I wrote its roadmap.
 > [Documented by EZO ↗](https://ezo.io/assetsonar/blog/automation-engine/)
 
 **A CMDB that actually models relationships** &nbsp;·&nbsp; `Rails` `MySQL` `Graph modeling`
@@ -76,10 +76,16 @@ Closed source, so here is what they were and what they had to solve.
 > and the React editor on top of it. Drop a device on a rack and it lands in the nearest free slot
 > tall enough to hold it, or the editor says there's no room. Shipped in 2026.
 
+**Tests that run while we sleep** &nbsp;·&nbsp; `Jenkins` `Docker` `Minitest` `RSpec`
+> I wrote test suites for all 14 of our device syncs, and fixed production bugs I found along the
+> way. Then I set up self-hosted Jenkins, which tests four products every night in throwaway Docker
+> containers and emails us what broke and which merge did it.
+
 Four titles in five years, and what stayed behind after each one: [mehboob.dev/#trajectory](https://mehboob.dev/#trajectory).
 
 ### Writing
 
+- [Ninety thousand lookups to open one page](https://mehboob.dev/blog/ninety-thousand-lookups-to-open-one-page/): an automation page took up to 122 seconds to open. My first fix was a cache. The one that shipped reads the data once and passes it down.
 - [A demo that can only show a working feature](https://mehboob.dev/blog/a-demo-that-can-only-show-a-working-feature/): `/demo` films a finished feature in the app on my machine, and a failed check throws the take away.
 - [What changed when an agent started using my CLI](https://mehboob.dev/blog/designing-a-cli-for-agents/): rmine was built for two callers from the start: me at a terminal, and a coding agent.
 - [Three agents that don't trust each other](https://mehboob.dev/blog/three-agents-that-dont-trust-each-other/): an effort estimator built from three subagents. What mattered was what to withhold from each one.
