@@ -7,10 +7,15 @@
 
 **Senior Backend Engineer** (Ruby on Rails) &nbsp;·&nbsp; Principal Software Engineer at EZO &nbsp;·&nbsp; Lahore, Pakistan &nbsp;·&nbsp; [mehboob.dev](https://mehboob.dev)
 
-Five years at [EZO](https://ezo.io/) on Rails backends and IT-asset systems. I led the CMDB build
-and I run our workflow automation program now. The tooling side got interesting along the way: a
-Redmine CLI, and Claude Code skills built on it that estimate work against the real codebase. I've
-also reviewed pull requests from 40+ engineers and interviewed about 100 candidates since 2022.
+Five years at [EZO](https://ezo.io/) on Rails backends and IT-asset systems. I lead our workflow
+automation program and wrote its roadmap. This year I took its slowest pages from
+[up to 122 seconds to about one](https://mehboob.dev/blog/ninety-thousand-lookups-to-open-one-page/),
+wrote test suites for all 14 of our device syncs, and set up the CI that tests four products every
+night. Before that I led the CMDB build.
+
+The tooling side got interesting along the way: a Redmine CLI, and Claude Code skills built on it
+that estimate work against the real codebase. I've also reviewed pull requests from 40+ engineers
+and interviewed about 100 candidates since 2022.
 
 <p>
   <img alt="Ruby" src="https://img.shields.io/badge/Ruby-1f2328?style=flat-square&logo=ruby&logoColor=white"/>
