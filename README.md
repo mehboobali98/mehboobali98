@@ -8,7 +8,7 @@
 **Senior Backend Engineer** (Ruby on Rails) &nbsp;·&nbsp; Principal Software Engineer at EZO &nbsp;·&nbsp; Lahore, Pakistan &nbsp;·&nbsp; [mehboob.dev](https://mehboob.dev)
 
 Five years at [EZO](https://ezo.io/) on Rails backends and IT-asset systems. I lead our workflow
-automation program and wrote its roadmap. This year I took its slowest pages from
+automation program and wrote its roadmap. In 2026 I took its slowest pages from
 [up to 122 seconds to about one](https://mehboob.dev/blog/ninety-thousand-lookups-to-open-one-page/),
 wrote test suites for all 14 of our device syncs, and set up the CI that tests four products every
 night. Before that I led the CMDB build.
@@ -31,7 +31,7 @@ and interviewed about 100 candidates since 2022.
 - **[rmine](https://github.com/mehboobali98/rmine)** &nbsp;`Go`<br>
   Redmine from a terminal, built for two callers from the start: me, and a coding agent. Structured output, profiles, time logging, an embedded Claude Code skill, tagged releases. My team at EZO uses it with rmine-skills.
 - **[rmine-skills](https://github.com/mehboobali98/rmine-skills)** &nbsp;`Python` `Node.js`<br>
-  Seven workflows on top of rmine. `/estimate` refuses to price a spec it can't read, grounds each line item in the real codebase, then hands the result to a validator that never sees how it was derived. It prices agent-driven work by default: the time to describe, review and check what an agent writes. `/calibrate` checks the whole rubric against hours actually logged. `/demo` films a finished feature in the developer's local app, one scene per acceptance criterion, and a failed check stops the take, so the video it posts to the ticket only ever shows a feature that works.
+  Seven workflows on top of rmine. `/estimate` refuses a spec it can't read, grounds each line item in the real codebase, then hands the result to a validator that never sees how it was derived. It estimates agent-driven work by default: the time to describe, review and check what an agent writes. `/calibrate` checks the whole rubric against hours actually logged. `/demo` films a finished feature in the developer's local app, one scene per acceptance criterion, and posts the video to the ticket. A failed check stops the recording.
 - **[clip-studio](https://github.com/mehboobali98/clip-studio)** &nbsp;`JavaScript`<br>
   Short videos from code, as a Claude Code skill. Every frame is a pure function of time, captured with Playwright and encoded with ffmpeg; two templates, a launch-style product demo and a motion-graphics clip. I use it for my own LinkedIn and portfolio videos.
 - **[bitwise_attributes](https://github.com/mehboobali98/bitwise_attributes)** &nbsp;`Ruby`<br>
@@ -84,7 +84,7 @@ Closed source, so here is what they were and what they had to solve.
 **Tests that run while we sleep** &nbsp;·&nbsp; `Jenkins` `Docker` `Minitest` `RSpec`
 > I wrote test suites for all 14 of our device syncs, and fixed production bugs I found along the
 > way. Then I set up self-hosted Jenkins, which tests four products every night in throwaway Docker
-> containers and emails us what broke and which merge did it.
+> containers, emails us what broke and searches for the merge behind it.
 
 Four titles in five years, and what stayed behind after each one: [mehboob.dev/#trajectory](https://mehboob.dev/#trajectory).
 
